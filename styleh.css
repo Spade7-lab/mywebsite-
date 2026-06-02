@@ -1,0 +1,125 @@
+*{padding:0;
+margin:0;
+box-sizing:border-box;
+}
+.list{ background color:#1C1A1A;
+padding:20px 30px;
+max-width:1200px;
+margin:0 auto;}
+
+.list h1{ color:  #E6D5B8; /* Creamy White text */
+    margin-bottom: 20px;
+    letter-spacing:1px;
+    font-family: 'cinzel', serif;
+}
+.list ul{list-style:none;}
+
+.list ul li{ margin-bottom:20px;}
+
+.list ul li a{ text-decoration:none;
+font-size:18px;
+font-family:'Montserrat', sans-serif;
+transition:all 0.2s ease-in-out, opacity:ease-in-out;
+margin-left:5px;
+color:#E6D5B8;
+display:inline-block;
+-webkit-tap-highlight-color: transparent;/*stops the blue highlight*/
+}
+
+.list ul li a:active{ 
+transform:scale(1.4);
+color:#FDFBF7;
+opacity:0.8;
+transition:none;
+}
+
+.list{
+background-color: #1C1A1A !important; /* Forces your velvety satin black back on! */
+    padding: 25px 20px;
+    }
+
+.bottom{
+background-color: #2C2A29; /* Deep luxury charcoal matches header */
+    color: #F3EFE0; /* Creamy White text */
+    padding: 25px 20px;
+    font-size: 0.9rem
+display:flex;
+justify-content:center;
+flex-direction:column;
+gap:15px;
+text-align:center;
+}
+
+.bottom a{color:#E6D5B8;
+font-family:sans-serif;
+text-decoration:none;}
+.bottom div{ color:#E6D5B8;
+margin-top:12px;
+font-family:'Poppins', 'Segoe UI', sans-serif;
+}
+
+.section{display:flex;
+justify-content:flex-start;
+text-align: center;
+min-height:75vh;
+align-items:center;
+flex-direction:column;
+margin-top:15px;
+padding:30px 10px;
+background:linear-gradient(135deg, #FDFBF7 0%, #F5F0E6 100%);
+}
+.section h2{font-family:'cinzel', serif; 
+color: #1C1A1A;
+letter-spacing:-0.5px;
+margin-bottom:25px;
+font-size:30px;
+}
+.section h3{color: #2C2A29
+line-height:1.4;
+margin-bottom:15px;
+margin-top:15px
+font-weight:600;
+font-family:'Montserrat', sans-serif !important;
+letter-spacing:0.5px;
+font-size:18px;
+}
+
+.section p{ color:#555250;
+font-size:17px;
+font-weight:400;
+line-height:1.7;
+font-family:sans-serif;
+margin:20px auto;
+}
+.section button{ 
+padding:20px 30px;
+text-align:center;
+margin: 30px auto;
+border-radius:12px;
+border:none;
+background-color: #E6D5B8 !important;
+    color: #1C1A1A !important
+    width:60%;
+    font-size:14px;
+    font-weight:500px;
+    letter-spacing:1px;  
+  position: relative;
+  z-index:5;   
+  box-shadow: 0 4px 15px rgba(28, 26, 26, 0.15) !important; 
+  transition:0.3s;
+  font-family:sans-serif;
+  }
+    
+
+    .section button:active{
+    transform: translateY(-12px) skewX(-50deg) scale(1.5);
+    opacity: 0.6;
+    background-color:#DCC6A0;
+    letter-spacing:3px;
+    box-shadow: 0 6px 20px rgba(230, 213, 184, 0.4) !important; 
+    }
+    
+    ortant; 
+    }
+    
+      
